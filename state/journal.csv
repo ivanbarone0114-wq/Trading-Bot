@@ -2018,3 +2018,6 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-01T14:32:07+00:00,alert,paper,V,us,BUY,,428.4700012207031,411.4195566600715,462.57089034196633,,score 0.636,
 2026-12-01T14:32:08+00:00,alert,paper,UNH,us,SELL,,354.5249938964844,,,,score -0.5,
 2026-12-01T14:32:10+00:00,alert,paper,CVX,us,BUY,,217.10000610351562,207.78885539386712,235.72230752281263,,score 0.636,
+2026-12-01T14:42:03+00:00,alert,paper,AVGO,us,SELL,,332.0849914550781,,,,score -0.5,
+2026-12-01T14:42:14+00:00,alert,paper,MIRG.BA,byma,SELL,,1750.0,,,,score -0.409,
+2026-12-01T14:42:17+00:00,alert,paper,MELI.BA,byma,SELL,,22350.0,,,,score -0.409,
