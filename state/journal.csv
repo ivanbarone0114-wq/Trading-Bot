@@ -2068,3 +2068,4 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-02T15:32:47+00:00,alert,paper,BA,us,SELL,,175.21499633789062,,,,score -0.409,
 2026-12-02T16:04:58+00:00,alert,paper,BYMA.BA,byma,SELL,,204.0,,,,score -0.409,
 2026-12-02T16:32:26+00:00,alert,paper,DOGE/USDT [T],crypto_t,SELL,,0.058706000447273254,0.049318685091165285,0.5870600044727325,,score -1.0,
+2026-12-02T16:42:10+00:00,alert,paper,DOGE/USDT [T],crypto_t,SELL,,0.05893,0.04909295865983166,0.5893,,score -0.991,
