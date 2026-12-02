@@ -2071,3 +2071,4 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-02T16:42:10+00:00,alert,paper,DOGE/USDT [T],crypto_t,SELL,,0.05893,0.04909295865983166,0.5893,,score -0.991,
 2026-12-02T16:52:44+00:00,alert,paper,PEP,us,BUY,,143.16000366210938,137.05945251939366,155.3611059475408,,score 0.409,
 2026-12-02T17:52:49+00:00,alert,paper,BBAR.BA,byma,SELL,,4985.0,,,,score -0.636,
+2026-12-02T18:22:23+00:00,alert,paper,TXAR.BA,byma,BUY,,703.0,629.8194500192338,849.3610999615323,,score 0.36,
