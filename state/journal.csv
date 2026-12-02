@@ -2063,3 +2063,6 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-02T15:02:54+00:00,alert,paper,MELI.BA,byma,SELL,,22500.0,,,,score -0.409,
 2026-12-02T15:22:54+00:00,alert,paper,TGNO4.BA,byma,SELL,,2710.0,,,,score -0.409,
 2026-12-02T15:22:58+00:00,alert,paper,TECO2.BA,byma,SELL,,3692.5,,,,score -0.409,
+2026-12-02T15:32:45+00:00,alert,paper,COST,us,BUY,,1088.780029296875,1053.9897086751998,1158.3606705402256,,score 0.409,
+2026-12-02T15:32:46+00:00,alert,paper,CAT,us,SELL,,591.0900268554688,,,,score -0.409,
+2026-12-02T15:32:47+00:00,alert,paper,BA,us,SELL,,175.21499633789062,,,,score -0.409,
