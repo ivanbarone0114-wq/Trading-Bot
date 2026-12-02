@@ -2058,3 +2058,4 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-02T14:33:08+00:00,alert,paper,CVX,us,BUY,,215.82000732421875,206.71802238392968,234.0239772047969,,score 0.636,
 2026-12-02T14:33:23+00:00,alert,paper,VALO.BA,byma,SELL,,517.0,,,,score -0.5,
 2026-12-02T14:33:23+00:00,alert,paper,MIRG.BA,byma,SELL,,1705.0,,,,score -0.409,
+2026-12-02T14:42:52+00:00,alert,paper,TEO,us,SELL,,10.6899995803833,,,,score -0.409,
