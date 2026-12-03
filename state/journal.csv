@@ -2082,3 +2082,5 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-03T00:02:08+00:00,alert,paper,LINK/USDT [T],crypto_t,SELL,,8.84127,7.2451490978997946,88.4127,,score -1.0,
 2026-12-03T00:02:15+00:00,alert,paper,AVAX/USDT [T],crypto_t,SELL,,6.387,5.169548942882794,63.87,,score -1.0,
 2026-12-03T04:01:29+00:00,alert,paper,BTC/USDT [F],crypto_f,BUY,,59373.3,57677.38524329081,61480.8,,score 1.0,
+2026-12-03T05:32:20+00:00,trade,paper,BTC/USDT [F],crypto_f,sell,0.008344097218745515,57638.11181434457,,,-20.293179524668176,stop,"{""resumen"":""Venta por stop con resultado -3.8% (Cripto Fibonacci)."",""pro"":[""Se respetó el stop: la pérdida quedó acotada en -3.8%""],""contra"":[""La tendencia sigue alcista: el stop pudo saltar por ruido; un stop más amplio habría evitado la salida""],""ret"":-0.0381,""score"":1.0}"
+2026-12-03T05:32:26+00:00,trade,paper,ETH/USDT [F],crypto_f,sell,0.20965843572780082,1612.0217935002877,,,-12.31555385040383,stop,"{""resumen"":""Venta por stop con resultado -3.3% (Cripto Fibonacci)."",""pro"":[""Se respetó el stop: la pérdida quedó acotada en -3.3%""],""contra"":[],""ret"":-0.0328,""score"":0.0}"
