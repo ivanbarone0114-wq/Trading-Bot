@@ -2238,3 +2238,4 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-09T16:52:34+00:00,alert,paper,GGAL,us,SELL,,27.329999923706055,,,,score -0.409,
 2026-12-09T16:52:53+00:00,alert,paper,SUPV,us,SELL,,4.920000076293945,,,,score -0.409,
 2026-12-09T17:02:57+00:00,alert,paper,BMA,us,SELL,,53.029998779296875,,,,score -0.409,
+2026-12-09T17:52:52+00:00,alert,paper,SUPV.BA,byma,SELL,,1735.0,,,,score -0.409,
