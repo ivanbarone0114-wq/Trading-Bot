@@ -2252,3 +2252,6 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-10T00:02:03+00:00,alert,paper,DOGE/USDT [T],crypto_t,SELL,,0.04945,0.037605247931966235,0.4945,,score -1.0,
 2026-12-10T00:02:10+00:00,alert,paper,LINK/USDT [T],crypto_t,SELL,,7.58015,5.824856113866964,75.8015,,score -1.0,
 2026-12-10T00:02:17+00:00,alert,paper,AVAX/USDT [T],crypto_t,SELL,,5.788,4.444087902820814,57.88,,score -1.0,
+2026-12-10T14:22:22+00:00,alert,paper,LOMA.BA,byma,BUY,,3295.0,2967.429846747444,3950.1403065051118,,score 0.5,
+2026-12-10T14:22:24+00:00,alert,paper,TRAN.BA,byma,BUY,,2852.5,2476.854015518521,3603.791968962958,,score 0.5,
+2026-12-10T14:22:26+00:00,alert,paper,NVDA.BA,byma,SELL,,9660.0,,,,score -0.636,
