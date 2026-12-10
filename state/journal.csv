@@ -2270,3 +2270,4 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-10T15:32:30+00:00,alert,paper,GGAL,us,SELL,,26.829999923706055,,,,score -0.409,
 2026-12-10T15:32:34+00:00,alert,paper,NFLX,us,SELL,,59.900001525878906,,,,score -0.409,
 2026-12-10T15:32:39+00:00,alert,paper,BA,us,SELL,,157.60000610351562,,,,score -0.636,
+2026-12-10T16:02:32+00:00,alert,paper,AMD,us,SELL,,417.2099914550781,,,,score -0.5,
