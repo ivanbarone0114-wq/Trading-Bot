@@ -2301,3 +2301,4 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-11T15:02:45+00:00,alert,paper,BBAR,us,SELL,,8.869999885559082,,,,score -0.409,
 2026-12-11T15:12:35+00:00,alert,paper,V,us,BUY,,431.82000732421875,415.4606882849482,464.53864540275976,,score 0.5,
 2026-12-11T15:12:48+00:00,alert,paper,SUPV.BA,byma,SELL,,1710.0,,,,score -0.409,
+2026-12-11T16:12:24+00:00,alert,paper,TXAR.BA,byma,BUY,,717.0,650.9684245406588,849.0631509186825,,score 0.575,
