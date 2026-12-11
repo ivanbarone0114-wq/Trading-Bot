@@ -2287,3 +2287,9 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-11T14:22:21+00:00,alert,paper,TRAN.BA,byma,BUY,,2817.5,2449.782810328423,3552.934379343155,,score 0.682,
 2026-12-11T14:22:23+00:00,alert,paper,GOOGL.BA,byma,SELL,,8100.0,,,,score -0.636,
 2026-12-11T14:22:23+00:00,alert,paper,NVDA.BA,byma,SELL,,9245.0,,,,score -0.5,
+2026-12-11T14:32:20+00:00,alert,paper,SPY,us,SELL,,703.9099731445312,,,,score -0.59,
+2026-12-11T14:32:21+00:00,alert,paper,NVDA,us,SELL,,125.37999725341797,,,,score -0.452,
+2026-12-11T14:32:26+00:00,alert,paper,MSFT,us,SELL,,439.739990234375,,,,score -0.5,
+2026-12-11T14:32:29+00:00,alert,paper,AMD,us,SELL,,404.0050048828125,,,,score -0.5,
+2026-12-11T14:32:35+00:00,alert,paper,BA,us,SELL,,159.26690673828125,,,,score -0.636,
+2026-12-11T14:32:47+00:00,trade,paper,CVX,us,sell,1.3654468060235003,204.14759594542082,,,-14.799260962933204,stop,"{""resumen"":""Venta por stop con resultado -3.9%."",""pro"":[""Se respetó el stop: la pérdida quedó acotada en -3.9%""],""contra"":[""Salió con RSI 32, zona donde suelen darse rebotes""],""ret"":-0.0388,""score"":-0.318}"
