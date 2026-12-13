@@ -2321,3 +2321,4 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-13T00:02:02+00:00,alert,paper,DOGE/USDT [T],crypto_t,SELL,,0.04734,0.03681667545578958,0.4734,,score -1.0,
 2026-12-13T00:02:09+00:00,alert,paper,LINK/USDT [T],crypto_t,SELL,,7.13756,5.547315247887735,71.37559999999999,,score -1.0,
 2026-12-13T00:02:16+00:00,alert,paper,AVAX/USDT [T],crypto_t,SELL,,5.714,4.496073458007616,57.14,,score -1.0,
+2026-12-13T04:02:09+00:00,alert,paper,AVAX/USDT [F],crypto_f,BUY,,5.793,5.5061862023625014,5.978,,score 1.0,
