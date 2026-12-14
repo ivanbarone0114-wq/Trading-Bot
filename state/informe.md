@@ -1,5 +1,5 @@
 # Informe del bot de trading (paper)
-Generado: 07/12/2026 01:06 (hora Argentina) | Período analizado: últimos 7 días (30/11 al 07/12)
+Generado: 14/12/2026 07:33 (hora Argentina) | Período analizado: últimos 7 días (07/12 al 14/12)
 
 ## 1. Resumen de rendimiento
 
@@ -7,9 +7,9 @@ Generado: 07/12/2026 01:06 (hora Argentina) | Período analizado: últimos 7 dí
 |---|---|---|---|---|---|---|---|---|
 | Cripto diario | USDT | 1,000.00 | 1,000.00 | +0.00% | 0.00 | 0.00 | 1,000.00 | 0.0% |
 | Cripto tendencia | USDT | 1,000.00 | 918.33 | -8.17% | -52.53 | 0.00 | 918.33 | 0.0% |
-| Cripto Fibonacci | USDT | 1,000.00 | 770.60 | -22.94% | -229.40 | 0.00 | 770.60 | 0.0% |
-| EE.UU. | USD | 1,000.00 | 871.76 | -12.82% | -132.10 | 26.73 | 0.22 | 100.0% |
-| BYMA | ARS | 1,500,000.00 | 1,385,492.55 | -7.63% | -108,514.92 | 42,419.55 | 1,502.55 | 99.9% |
+| Cripto Fibonacci | USDT | 1,000.00 | 762.51 | -23.75% | -229.40 | -7.32 | 0.27 | 100.0% |
+| EE.UU. | USD | 1,000.00 | 831.99 | -16.80% | -139.76 | -5.43 | 0.28 | 100.0% |
+| BYMA | ARS | 1,500,000.00 | 1,299,950.62 | -13.34% | -148,950.22 | -2,939.43 | 3,378.12 | 99.7% |
 | EE.UU. Fibonacci | USD | 1,000.00 | 1,000.00 | +0.00% | 0.00 | 0.00 | 1,000.00 | 0.0% |
 | BYMA Fibonacci | ARS | 1,500,000.00 | 1,500,000.00 | +0.00% | 0.00 | 0.00 | 1,500,000.00 | 0.0% |
 
@@ -19,36 +19,38 @@ _El rendimiento total compara el patrimonio actual con el capital configurado. S
 
 | Índice | Últimos 7 días | Últimos 30 días |
 |---|---|---|
-| S&P 500 (SPY) | -0.03% | -5.05% |
+| S&P 500 (SPY) | -3.13% | -7.18% |
 | Merval (ARS) | — | — |
-| Bitcoin | -20.76% | -37.73% |
+| Bitcoin | -1.26% | -26.95% |
 
 ## 2. Estadísticas de operaciones cerradas
 
-**Últimos 7 días:** 4 operaciones | acierto 0% | ganancia prom. — | pérdida prom. -4.74% | expectativa -4.74% | profit factor 0.00 | duración prom. 0.8 días | cierres: stop 4
+**Últimos 7 días:** 4 operaciones | acierto 25% | ganancia prom. +7.86% | pérdida prom. -6.67% | expectativa -3.04% | profit factor 0.00 | duración prom. 15.1 días | cierres: objetivo 1, stop 3
 
-**Desde el inicio:** 76 operaciones | acierto 14% | ganancia prom. +2.54% | pérdida prom. -12.47% | expectativa -10.29% | profit factor 0.43 | duración prom. 5.1 días | cierres: cambio de estrategia 1, objetivo 13, stop 50, residuo 2, señal 10
+**Desde el inicio:** 80 operaciones | acierto 15% | ganancia prom. +2.98% | pérdida prom. -12.21% | expectativa -9.93% | profit factor 0.35 | duración prom. 5.6 días | cierres: stop 53, residuo 2, objetivo 14, cambio de estrategia 1, señal 10
 
 ## 3. Operaciones cerradas (últimos 7 días)
 
 | Activo | Mercado | Entrada | Precio entrada | Salida | Precio salida | Días | Resultado % | PnL | Motivo | Score de entrada |
 |---|---|---|---|---|---|---|---|---|---|---|
-| BTC/USDT [F] | Cripto Fibonacci | 02/12 01:01 | 59,952.56 | 03/12 02:32 | 57,638.11 | 1.1 | -4.06% | -20.29 | stop | 1.0 |
-| ETH/USDT [F] | Cripto Fibonacci | 02/12 01:02 | 1,667.48 | 03/12 02:32 | 1,612.02 | 1.1 | -3.52% | -12.32 | stop | 1.0 |
-| AVAX/USDT [F] | Cripto Fibonacci | 04/12 09:01 | 6.07 | 04/12 19:41 | 5.77 | 0.4 | -5.01% | -15.89 | stop | 1.0 |
-| ETH/USDT [F] | Cripto Fibonacci | 04/12 09:01 | 1,567.65 | 04/12 19:51 | 1,470.54 | 0.5 | -6.39% | -31.96 | stop | 1.0 |
+| DIS | EE.UU. | 20/11 11:33 | 121.72 | 07/12 11:43 | 132.81 | 17.0 | +7.86% | 25.15 | objetivo | 0.5 |
+| PEP | EE.UU. | 18/11 11:33 | 141.53 | 09/12 16:03 | 134.91 | 21.2 | -5.85% | -18.01 | stop | 0.5 |
+| TSLA.BA | BYMA | 19/11 11:22 | 44,662.32 | 09/12 16:43 | 41,133.57 | 20.2 | -9.05% | -40,435.30 | stop | 0.636 |
+| CVX | EE.UU. | 09/12 16:03 | 212.49 | 11/12 11:32 | 204.15 | 1.8 | -5.10% | -14.80 | stop | 0.5 |
 
 ## 4. Posiciones abiertas
 
 | Activo | Mercado | Cantidad | Precio entrada | Precio actual | Resultado % | Stop | Objetivo | Distancia al stop | % del mercado | Días abierta |
 |---|---|---|---|---|---|---|---|---|---|---|
-| AAPL.BA | BYMA | 12.0000 | 29,414.70 | 30,260.00 | +2.87% | 27,797.70 | 32,604.61 | -8.14% | 26.2% | 25.6 |
-| PEP | EE.UU. | 2.1761 | 141.53 | 138.17 | -2.37% | 134.98 | 154.42 | -2.31% | 34.5% | 18.6 |
-| SPY.BA | BYMA | 1.0000 | 20,910.45 | 21,310.00 | +1.91% | 20,132.91 | 22,434.17 | -5.52% | 1.5% | 18.5 |
-| TSLA.BA | BYMA | 10.0000 | 44,662.32 | 47,960.00 | +7.38% | 41,154.14 | 51,611.72 | -14.19% | 34.6% | 17.6 |
-| DIS | EE.UU. | 2.6296 | 121.72 | 130.03 | +6.83% | 116.05 | 132.88 | -10.75% | 39.2% | 16.6 |
-| AMZN.BA | BYMA | 168.0000 | 3,101.55 | 3,095.00 | -0.21% | 2,862.04 | 3,575.91 | -7.53% | 37.5% | 16.4 |
-| V | EE.UU. | 0.5312 | 408.02 | 430.97 | +5.62% | 390.37 | 442.72 | -9.42% | 26.3% | 13.6 |
+| AAPL.BA | BYMA | 12.0000 | 29,414.70 | 29,880.00 | +1.58% | 27,797.70 | 32,604.61 | -6.97% | 27.6% | 32.8 |
+| SPY.BA | BYMA | 1.0000 | 20,910.45 | 20,740.00 | -0.82% | 20,132.91 | 22,434.17 | -2.93% | 1.6% | 25.7 |
+| AMZN.BA | BYMA | 168.0000 | 3,101.55 | 3,075.00 | -0.86% | 2,862.04 | 3,575.91 | -6.93% | 39.7% | 23.7 |
+| V | EE.UU. | 0.5312 | 408.02 | 429.40 | +5.24% | 390.37 | 442.72 | -9.09% | 27.4% | 20.8 |
+| PFE | EE.UU. | 11.9595 | 28.84 | 27.82 | -3.55% | 27.63 | 31.23 | -0.69% | 40.0% | 6.8 |
+| LINK/USDT [F] | Cripto Fibonacci | 67.8787 | 7.37 | 7.21 | -2.17% | 6.83 | 7.75 | -5.22% | 64.2% | 5.6 |
+| ETH/USDT [F] | Cripto Fibonacci | 0.1872 | 1,438.44 | 1,457.22 | +1.31% | 1,232.96 | 1,613.04 | -15.39% | 35.8% | 5.1 |
+| LOMA.BA | BYMA | 123.0000 | 3,289.14 | 3,257.50 | -0.96% | 2,963.19 | 3,936.11 | -9.03% | 30.8% | 4.6 |
+| COST | EE.UU. | 0.2583 | 1,066.49 | 1,048.88 | -1.65% | 1,029.39 | 1,139.10 | -1.86% | 32.6% | 2.8 |
 
 ## 5. Evolución del patrimonio (cierre diario)
 
@@ -98,114 +100,119 @@ _El rendimiento total compara el patrimonio actual con el capital configurado. S
 | 2026-12-02 | 1000.0 | 918.325 | 883.3314 | 1424732.5519 | 1760.76 |
 | 2026-12-03 | 1000.0 | 918.325 | 883.3314 | 1409032.5519 | 1700.26 |
 | 2026-12-05 | 1000.0 | 918.325 | 871.76 | 1408752.5519 | 1699.01 |
+| 2026-12-08 | 1000.0 | 918.325 | 876.07 | 1335702.5519 | 1749.21 |
+| 2026-12-09 | 1000.0 | 918.325 | 874.6779 | 1335702.5519 | 1746.0 |
+| 2026-12-10 | 1000.0 | 918.325 | 858.8609 | 1325280.6211 | 1758.6 |
+| 2026-12-11 | 1000.0 | 918.325 | 838.8693 | 1309015.6211 | 1768.77 |
+| 2026-12-12 | 1000.0 | 918.325 | 831.9896 | 1299810.6211 | 1759.09 |
 
 ## 6. Señales actuales de todos los activos
 
-Analizados 94 activos: 7 BUY, 14 SELL, 73 HOLD.
+Analizados 94 activos: 3 BUY, 14 SELL, 77 HOLD.
 
 | Activo | Mercado | Señal | Score | Precio | Var. 30 días | RSI | MACD | Tendencia | Velas |
 |---|---|---|---|---|---|---|---|---|---|
-| V | EE.UU. | BUY | +0.64 | 430.97 | -1.10% | 61 | ↑ | alcista | — |
-| MA | EE.UU. | BUY | +0.64 | 668.06 | -0.69% | 61 | ↑ | alcista | — |
-| PFE | EE.UU. | BUY | +0.64 | 28.86 | -4.90% | 53 | ↑ | alcista | — |
-| TSLA | EE.UU. | BUY | +0.50 | 410.65 | +6.61% | 57 | ↑ | alcista | — |
-| CVX | EE.UU. | BUY | +0.50 | 212.31 | -1.33% | 48 | ↑ | alcista | — |
-| TSLA.BA | BYMA | BUY | +0.50 | 47,960.00 | +11.22% | 60 | ↑ | alcista | — |
-| SPY.BA | BYMA | BUY | +0.50 | 21,310.00 | -0.84% | 53 | ↑ | alcista | — |
-| DIS | EE.UU. | HOLD | +0.32 | 130.03 | +9.31% | 71 | ↑ | alcista | — |
-| AAPL | EE.UU. | HOLD | +0.23 | 345.87 | -0.97% | 47 | ↓ | alcista | — |
-| WMT | EE.UU. | HOLD | +0.23 | 126.76 | -1.87% | 52 | ↓ | alcista | — |
-| COST | EE.UU. | HOLD | +0.23 | 1,105.04 | +8.56% | 70 | ↓ | alcista | — |
-| KO.BA | BYMA | HOLD | +0.23 | 33,540.00 | +3.78% | 58 | ↓ | alcista | — |
-| BTC/USDT [D] | Cripto diario | HOLD | +0.20 | 47,195.40 | — | 62 | ↑ | lateral | — |
-| ETH/USDT [D] | Cripto diario | HOLD | +0.20 | 1,468.88 | — | 64 | ↑ | alcista | — |
-| SOL/USDT [D] | Cripto diario | HOLD | +0.20 | 61.45 | — | 56 | ↓ | alcista | — |
-| XRP/USDT [D] | Cripto diario | HOLD | +0.20 | 0.78 | — | 59 | ↑ | alcista | — |
-| ADA/USDT [D] | Cripto diario | HOLD | +0.20 | 0.13 | — | 58 | ↓ | alcista | — |
-| DOGE/USDT [D] | Cripto diario | HOLD | +0.20 | 0.05 | — | 59 | ↓ | alcista | — |
-| LINK/USDT [D] | Cripto diario | HOLD | +0.20 | 7.60 | — | 55 | ↑ | lateral | — |
-| AVAX/USDT [D] | Cripto diario | HOLD | +0.20 | 5.74 | — | 60 | ↑ | alcista | — |
-| KO | EE.UU. | HOLD | +0.19 | 95.72 | +0.47% | 53 | ↓ | alcista | — |
-| LOMA.BA | BYMA | HOLD | +0.14 | 3,325.00 | +11.95% | 67 | ↑ | lateral | — |
-| PEP | EE.UU. | HOLD | +0.11 | 138.17 | -1.94% | 49 | ↓ | alcista | — |
-| AAPL.BA | BYMA | HOLD | +0.09 | 30,260.00 | +3.21% | 54 | ↓ | alcista | — |
-| AMZN.BA | BYMA | HOLD | +0.09 | 3,095.00 | +0.08% | 53 | ↓ | alcista | — |
-| LOMA | EE.UU. | HOLD | +0.07 | 9.53 | +6.96% | 64 | ↑ | lateral | — |
-| COME.BA | BYMA | HOLD | +0.07 | 37.78 | +16.32% | 66 | ↑ | lateral | — |
-| ALUA.BA | BYMA | HOLD | +0.06 | 842.00 | +4.47% | 54 | ↑ | lateral | — |
-| GLOB | EE.UU. | HOLD | +0.04 | 47.42 | -1.29% | 54 | ↓ | alcista | — |
-| BTC/USDT [F] | Cripto Fibonacci | HOLD | +0.00 | 47,195.40 | -37.92% | 44 | ↑ | bajista | — |
-| ETH/USDT [F] | Cripto Fibonacci | HOLD | +0.00 | 1,468.88 | -34.67% | 49 | ↑ | bajista | — |
-| SOL/USDT [F] | Cripto Fibonacci | HOLD | +0.00 | 61.45 | -31.92% | 46 | ↑ | bajista | — |
-| XRP/USDT [F] | Cripto Fibonacci | HOLD | +0.00 | 0.78 | -33.94% | 43 | ↑ | bajista | — |
-| ADA/USDT [F] | Cripto Fibonacci | HOLD | +0.00 | 0.13 | -30.11% | 47 | ↑ | bajista | — |
-| DOGE/USDT [F] | Cripto Fibonacci | HOLD | +0.00 | 0.05 | -31.56% | 47 | ↑ | bajista | — |
-| LINK/USDT [F] | Cripto Fibonacci | HOLD | +0.00 | 7.60 | -30.11% | 42 | ↑ | bajista | — |
-| AVAX/USDT [F] | Cripto Fibonacci | HOLD | +0.00 | 5.74 | -31.27% | 48 | ↑ | bajista | — |
-| YPFD.BA | BYMA | HOLD | -0.02 | 5,825.00 | -16.73% | 36 | ↑ | bajista | martillo |
-| TGSU2.BA | BYMA | HOLD | -0.04 | 7,295.00 | -6.71% | 45 | ↑ | bajista | martillo,doji |
-| XOM | EE.UU. | HOLD | -0.04 | 162.30 | -3.51% | 45 | ↑ | bajista | doji |
-| AMD | EE.UU. | HOLD | -0.04 | 451.14 | -7.70% | 46 | ↑ | bajista | — |
-| BMA | EE.UU. | HOLD | -0.04 | 51.85 | -13.41% | 42 | ↑ | bajista | envolvente alcista |
-| SUPV | EE.UU. | HOLD | -0.04 | 4.98 | -15.45% | 42 | ↑ | bajista | envolvente alcista |
-| SUPV.BA | BYMA | HOLD | -0.04 | 1,765.00 | -10.99% | 43 | ↑ | bajista | envolvente alcista |
-| TRAN.BA | BYMA | HOLD | -0.04 | 2,892.50 | +39.53% | 73 | ↑ | lateral | doji |
-| TXAR.BA | BYMA | HOLD | -0.06 | 697.00 | -5.04% | 48 | ↓ | lateral | — |
-| AMZN | EE.UU. | HOLD | -0.07 | 254.52 | -4.33% | 48 | ↓ | lateral | — |
-| JNJ | EE.UU. | HOLD | -0.07 | 268.29 | -2.42% | 48 | ↓ | lateral | — |
-| MSFT.BA | BYMA | HOLD | -0.07 | 26,280.00 | -15.33% | 31 | ↓ | lateral | — |
-| UNH | EE.UU. | HOLD | -0.09 | 362.16 | -11.53% | 45 | ↑ | bajista | — |
-| VALO.BA | BYMA | HOLD | -0.09 | 519.00 | -4.68% | 50 | ↑ | bajista | — |
-| SPY | EE.UU. | HOLD | -0.11 | 728.08 | -5.05% | 45 | ↑ | bajista | — |
-| GOOGL.BA | BYMA | HOLD | -0.11 | 8,620.00 | +2.50% | 49 | ↑ | bajista | — |
-| QQQ.BA | BYMA | HOLD | -0.11 | 57,475.00 | -1.20% | 50 | ↑ | bajista | — |
-| MELI | EE.UU. | HOLD | -0.17 | 1,479.54 | -14.96% | 43 | ↑ | bajista | — |
-| NVDA | EE.UU. | HOLD | -0.18 | 138.81 | -30.53% | 35 | ↑ | bajista | — |
-| META.BA | BYMA | HOLD | -0.18 | 45,700.00 | — | 100 | ↓ | lateral | — |
-| VIST | EE.UU. | HOLD | -0.18 | 50.21 | -19.04% | 32 | ↑ | bajista | doji |
-| BMA.BA | BYMA | HOLD | -0.19 | 9,100.00 | -9.72% | 43 | ↑ | bajista | — |
-| PAMP.BA | BYMA | HOLD | -0.20 | 4,352.50 | -0.29% | 42 | ↑ | bajista | — |
-| CEPU.BA | BYMA | HOLD | -0.20 | 1,839.00 | +8.82% | 50 | ↑ | bajista | — |
-| GGAL.BA | BYMA | HOLD | -0.21 | 4,802.50 | -7.02% | 43 | ↑ | bajista | — |
-| YPF | EE.UU. | HOLD | -0.23 | 33.25 | -20.09% | 35 | ↑ | bajista | — |
-| GGAL | EE.UU. | HOLD | -0.23 | 27.37 | -11.57% | 42 | ↑ | bajista | — |
-| GOOGL | EE.UU. | HOLD | -0.23 | 285.39 | -1.23% | 46 | ↑ | bajista | — |
-| META | EE.UU. | HOLD | -0.23 | 625.70 | -0.68% | 49 | ↑ | bajista | — |
-| AVGO | EE.UU. | HOLD | -0.23 | 317.18 | -2.55% | 46 | ↑ | bajista | — |
-| CAT | EE.UU. | HOLD | -0.23 | 586.44 | -0.82% | 46 | ↑ | bajista | doji |
-| PAM | EE.UU. | HOLD | -0.23 | 62.12 | -4.19% | 39 | ↑ | bajista | — |
-| CEPU | EE.UU. | HOLD | -0.23 | 10.51 | +3.75% | 46 | ↑ | bajista | — |
-| TGS | EE.UU. | HOLD | -0.23 | 20.86 | -10.28% | 44 | ↑ | bajista | — |
-| TEO | EE.UU. | HOLD | -0.23 | 10.22 | -2.11% | 43 | ↑ | bajista | — |
-| CRES.BA | BYMA | HOLD | -0.23 | 1,473.00 | -5.09% | 44 | ↑ | bajista | — |
-| EDN.BA | BYMA | HOLD | -0.23 | 1,121.00 | -11.03% | 39 | ↑ | bajista | doji |
-| TECO2.BA | BYMA | HOLD | -0.23 | 3,567.50 | +2.00% | 45 | ↑ | bajista | — |
-| BYMA.BA | BYMA | HOLD | -0.23 | 218.25 | +4.43% | 56 | ↑ | bajista | — |
-| MIRG.BA | BYMA | HOLD | -0.23 | 1,750.00 | -0.57% | 48 | ↑ | bajista | — |
-| NVDA.BA | BYMA | HOLD | -0.23 | 10,150.00 | -27.81% | 34 | ↑ | bajista | — |
-| MELI.BA | BYMA | HOLD | -0.23 | 21,570.00 | -11.45% | 45 | ↑ | bajista | — |
-| MSFT | EE.UU. | HOLD | -0.32 | 450.00 | -18.88% | 27 | ↓ | bajista | — |
-| NFLX | EE.UU. | SELL | -0.41 | 57.98 | -12.67% | 36 | ↑ | bajista | envolvente bajista |
-| BA | EE.UU. | SELL | -0.41 | 169.49 | -4.24% | 47 | ↑ | bajista | envolvente bajista |
-| TGNO4.BA | BYMA | SELL | -0.41 | 2,730.00 | +1.68% | 52 | ↑ | bajista | envolvente bajista |
-| JPM | EE.UU. | SELL | -0.43 | 317.85 | -9.73% | 40 | ↓ | bajista | — |
-| BBAR | EE.UU. | SELL | -0.46 | 8.59 | -23.17% | 32 | ↓ | bajista | envolvente alcista |
-| BBAR.BA | BYMA | SELL | -0.64 | 5,015.00 | -19.11% | 34 | ↓ | bajista | — |
-| BTC/USDT [T] | Cripto tendencia | SELL | -1.00 | 46,447.60 | -37.73% | 23 | ↓ | bajista | — |
-| ETH/USDT [T] | Cripto tendencia | SELL | -1.00 | 1,432.93 | -34.48% | 28 | ↓ | bajista | — |
-| SOL/USDT [T] | Cripto tendencia | SELL | -1.00 | 61.21 | -31.64% | 31 | ↓ | bajista | — |
-| XRP/USDT [T] | Cripto tendencia | SELL | -1.00 | 0.77 | -33.31% | 25 | ↓ | bajista | — |
-| ADA/USDT [T] | Cripto tendencia | SELL | -1.00 | 0.13 | -28.96% | 31 | ↓ | bajista | — |
-| DOGE/USDT [T] | Cripto tendencia | SELL | -1.00 | 0.05 | -31.07% | 33 | ↓ | bajista | — |
-| LINK/USDT [T] | Cripto tendencia | SELL | -1.00 | 7.56 | -29.78% | 29 | ↓ | bajista | — |
-| AVAX/USDT [T] | Cripto tendencia | SELL | -1.00 | 5.68 | -30.31% | 31 | ↓ | bajista | — |
+| TRAN.BA | BYMA | BUY | +0.68 | 2,892.50 | +48.94% | 68 | ↑ | alcista | envolvente alcista |
+| BTC/USDT [F] | Cripto Fibonacci | HOLD | +0.67 | 47,334.70 | -30.31% | 46 | ↓ | bajista | — |
+| TXAR.BA | BYMA | BUY | +0.57 | 721.00 | +5.56% | 56 | ↑ | alcista | — |
+| LOMA.BA | BYMA | BUY | +0.50 | 3,257.50 | +11.08% | 60 | ↑ | alcista | doji |
+| DIS | EE.UU. | HOLD | +0.32 | 131.70 | +10.07% | 69 | ↑ | alcista | envolvente bajista |
+| AVGO | EE.UU. | HOLD | +0.27 | 350.80 | +1.62% | 57 | ↑ | lateral | — |
+| WMT | EE.UU. | HOLD | +0.23 | 124.17 | -1.00% | 45 | ↓ | alcista | — |
+| COST | EE.UU. | HOLD | +0.23 | 1,048.88 | -0.85% | 46 | ↓ | alcista | — |
+| AAPL.BA | BYMA | HOLD | +0.23 | 29,880.00 | +0.61% | 48 | ↓ | alcista | — |
+| AMZN.BA | BYMA | HOLD | +0.23 | 3,075.00 | +0.00% | 51 | ↓ | alcista | — |
+| KO.BA | BYMA | HOLD | +0.23 | 33,260.00 | +2.15% | 54 | ↓ | alcista | — |
+| ALUA.BA | BYMA | HOLD | +0.22 | 871.50 | +13.77% | 60 | ↑ | alcista | — |
+| KO | EE.UU. | HOLD | +0.21 | 94.18 | -2.94% | 45 | ↓ | alcista | — |
+| META | EE.UU. | HOLD | +0.14 | 687.34 | +9.32% | 63 | ↑ | lateral | — |
+| BTC/USDT [D] | Cripto diario | HOLD | +0.10 | 46,854.80 | — | 34 | ↓ | bajista | — |
+| ETH/USDT [D] | Cripto diario | HOLD | +0.10 | 1,461.56 | — | 42 | ↓ | lateral | — |
+| SOL/USDT [D] | Cripto diario | HOLD | +0.10 | 57.29 | — | 43 | ↓ | bajista | — |
+| XRP/USDT [D] | Cripto diario | HOLD | +0.10 | 0.78 | — | 38 | ↓ | bajista | — |
+| ADA/USDT [D] | Cripto diario | HOLD | +0.10 | 0.12 | — | 44 | ↓ | bajista | — |
+| DOGE/USDT [D] | Cripto diario | HOLD | +0.10 | 0.05 | — | 37 | ↓ | bajista | — |
+| LINK/USDT [D] | Cripto diario | HOLD | +0.10 | 7.22 | — | 47 | ↓ | lateral | — |
+| AVAX/USDT [D] | Cripto diario | HOLD | +0.10 | 5.71 | — | 42 | ↓ | bajista | — |
+| V | EE.UU. | HOLD | +0.09 | 429.40 | +0.90% | 56 | ↓ | alcista | — |
+| MA | EE.UU. | HOLD | +0.09 | 661.33 | +0.09% | 54 | ↓ | alcista | — |
+| LOMA | EE.UU. | HOLD | +0.07 | 9.31 | +5.32% | 56 | ↑ | lateral | doji |
+| COME.BA | BYMA | HOLD | +0.07 | 35.18 | +9.25% | 55 | ↑ | lateral | doji |
+| BYMA.BA | BYMA | HOLD | +0.07 | 228.75 | +15.82% | 63 | ↑ | lateral | doji |
+| ETH/USDT [F] | Cripto Fibonacci | HOLD | +0.00 | 1,485.88 | -23.68% | 55 | ↑ | bajista | — |
+| SOL/USDT [F] | Cripto Fibonacci | HOLD | +0.00 | 57.88 | -24.63% | 47 | ↑ | bajista | — |
+| XRP/USDT [F] | Cripto Fibonacci | HOLD | +0.00 | 0.78 | -21.87% | 48 | ↑ | bajista | — |
+| ADA/USDT [F] | Cripto Fibonacci | HOLD | +0.00 | 0.12 | -24.04% | 47 | ↑ | bajista | — |
+| DOGE/USDT [F] | Cripto Fibonacci | HOLD | +0.00 | 0.05 | -24.69% | 49 | ↑ | bajista | — |
+| LINK/USDT [F] | Cripto Fibonacci | HOLD | +0.00 | 7.30 | -24.97% | 51 | ↑ | bajista | — |
+| AVAX/USDT [F] | Cripto Fibonacci | HOLD | +0.00 | 5.80 | -28.88% | 53 | ↓ | bajista | — |
+| TECO2.BA | BYMA | HOLD | -0.02 | 3,702.50 | +5.48% | 52 | ↑ | bajista | envolvente alcista |
+| TGNO4.BA | BYMA | HOLD | -0.04 | 2,740.00 | +7.56% | 52 | ↑ | bajista | envolvente alcista |
+| AAPL | EE.UU. | HOLD | -0.07 | 338.65 | -4.70% | 41 | ↓ | lateral | — |
+| AMZN | EE.UU. | HOLD | -0.07 | 252.39 | -5.18% | 47 | ↓ | lateral | — |
+| JNJ | EE.UU. | HOLD | -0.07 | 258.48 | -7.36% | 39 | ↓ | lateral | — |
+| TSLA.BA | BYMA | HOLD | -0.07 | 41,040.00 | -5.13% | 41 | ↓ | lateral | — |
+| SPY.BA | BYMA | HOLD | -0.07 | 20,740.00 | -1.98% | 44 | ↓ | lateral | — |
+| BBAR.BA | BYMA | HOLD | -0.09 | 5,250.00 | -11.54% | 41 | ↑ | bajista | doji |
+| TSLA | EE.UU. | HOLD | -0.14 | 349.17 | -10.66% | 39 | ↓ | lateral | — |
+| PFE | EE.UU. | HOLD | -0.14 | 27.82 | -5.53% | 41 | ↓ | lateral | — |
+| PEP | EE.UU. | HOLD | -0.14 | 133.97 | -5.93% | 38 | ↓ | lateral | — |
+| GLOB | EE.UU. | HOLD | -0.14 | 43.87 | -5.33% | 46 | ↓ | lateral | — |
+| META.BA | BYMA | HOLD | -0.18 | 50,400.00 | — | 100 | ↓ | lateral | — |
+| CEPU.BA | BYMA | HOLD | -0.18 | 1,865.00 | +10.16% | 52 | ↑ | bajista | — |
+| GGAL.BA | BYMA | HOLD | -0.19 | 4,932.50 | -0.90% | 48 | ↑ | bajista | — |
+| BMA.BA | BYMA | HOLD | -0.19 | 9,685.00 | +1.25% | 54 | ↑ | bajista | — |
+| MELI | EE.UU. | HOLD | -0.19 | 1,456.27 | -3.69% | 42 | ↑ | bajista | — |
+| TGSU2.BA | BYMA | HOLD | -0.20 | 7,535.00 | +6.58% | 52 | ↑ | bajista | — |
+| YPFD.BA | BYMA | HOLD | -0.21 | 5,810.00 | -6.52% | 38 | ↑ | bajista | — |
+| VIST | EE.UU. | HOLD | -0.21 | 49.30 | -11.92% | 34 | ↑ | bajista | — |
+| PAMP.BA | BYMA | HOLD | -0.22 | 4,450.00 | +5.08% | 48 | ↑ | bajista | — |
+| YPF | EE.UU. | HOLD | -0.23 | 32.97 | -11.75% | 36 | ↑ | bajista | — |
+| GGAL | EE.UU. | HOLD | -0.23 | 28.09 | -5.96% | 47 | ↑ | bajista | doji |
+| GOOGL | EE.UU. | HOLD | -0.23 | 268.85 | -8.31% | 37 | ↑ | bajista | — |
+| NFLX | EE.UU. | HOLD | -0.23 | 61.89 | -4.11% | 52 | ↑ | bajista | — |
+| UNH | EE.UU. | HOLD | -0.23 | 341.69 | -14.65% | 36 | ↑ | bajista | — |
+| CAT | EE.UU. | HOLD | -0.23 | 530.00 | -11.90% | 36 | ↑ | bajista | — |
+| BMA | EE.UU. | HOLD | -0.23 | 54.67 | -4.47% | 50 | ↑ | bajista | — |
+| PAM | EE.UU. | HOLD | -0.23 | 63.17 | -0.61% | 45 | ↑ | bajista | — |
+| CEPU | EE.UU. | HOLD | -0.23 | 10.68 | +4.81% | 49 | ↑ | bajista | doji |
+| TGS | EE.UU. | HOLD | -0.23 | 21.32 | +0.28% | 49 | ↑ | bajista | — |
+| SUPV | EE.UU. | HOLD | -0.23 | 5.00 | -14.09% | 44 | ↑ | bajista | — |
+| BBAR | EE.UU. | HOLD | -0.23 | 8.93 | -16.23% | 39 | ↑ | bajista | doji |
+| TEO | EE.UU. | HOLD | -0.23 | 10.58 | +0.00% | 50 | ↑ | bajista | — |
+| CRES.BA | BYMA | HOLD | -0.23 | 1,457.00 | -3.83% | 43 | ↑ | bajista | — |
+| EDN.BA | BYMA | HOLD | -0.23 | 1,179.00 | -1.83% | 49 | ↑ | bajista | — |
+| SUPV.BA | BYMA | HOLD | -0.23 | 1,780.00 | -8.01% | 46 | ↑ | bajista | — |
+| VALO.BA | BYMA | HOLD | -0.23 | 518.50 | -2.17% | 50 | ↑ | bajista | — |
+| MIRG.BA | BYMA | HOLD | -0.23 | 1,730.00 | -3.08% | 46 | ↑ | bajista | — |
+| MELI.BA | BYMA | HOLD | -0.23 | 21,320.00 | +1.48% | 45 | ↑ | bajista | — |
+| AMD | EE.UU. | HOLD | -0.25 | 420.28 | -23.99% | 43 | ↓ | bajista | — |
+| MSFT.BA | BYMA | HOLD | -0.25 | 25,840.00 | -10.71% | 31 | ↓ | bajista | doji |
+| XOM | EE.UU. | HOLD | -0.28 | 152.54 | -7.92% | 31 | ↓ | bajista | — |
+| CVX | EE.UU. | HOLD | -0.32 | 198.47 | -6.17% | 30 | ↓ | bajista | — |
+| NVDA.BA | BYMA | HOLD | -0.32 | 9,400.00 | -22.63% | 32 | ↓ | bajista | martillo |
+| QQQ.BA | BYMA | HOLD | -0.32 | 56,450.00 | -2.12% | 47 | ↓ | bajista | — |
+| NVDA | EE.UU. | SELL | -0.42 | 127.53 | -26.48% | 33 | ↓ | bajista | — |
+| JPM | EE.UU. | SELL | -0.43 | 302.90 | -11.79% | 30 | ↓ | bajista | — |
+| GOOGL.BA | BYMA | SELL | -0.46 | 8,175.00 | -3.48% | 41 | ↓ | bajista | martillo |
+| MSFT | EE.UU. | SELL | -0.50 | 439.91 | -15.42% | 32 | ↓ | bajista | — |
+| SPY | EE.UU. | SELL | -0.54 | 705.29 | -7.18% | 37 | ↓ | bajista | — |
+| BA | EE.UU. | SELL | -0.64 | 159.87 | -8.40% | 37 | ↓ | bajista | — |
+| BTC/USDT [T] | Cripto tendencia | SELL | -1.00 | 47,625.60 | -26.95% | 32 | ↑ | bajista | — |
+| ETH/USDT [T] | Cripto tendencia | SELL | -1.00 | 1,470.84 | -17.69% | 36 | ↑ | bajista | — |
+| SOL/USDT [T] | Cripto tendencia | SELL | -1.00 | 57.52 | -18.51% | 32 | ↑ | bajista | — |
+| XRP/USDT [T] | Cripto tendencia | SELL | -1.00 | 0.79 | -14.97% | 33 | ↑ | bajista | — |
+| ADA/USDT [T] | Cripto tendencia | SELL | -1.00 | 0.12 | -15.98% | 31 | ↑ | bajista | — |
+| DOGE/USDT [T] | Cripto tendencia | SELL | -1.00 | 0.05 | -17.09% | 34 | ↑ | bajista | — |
+| LINK/USDT [T] | Cripto tendencia | SELL | -1.00 | 7.21 | -18.79% | 32 | ↓ | bajista | — |
+| AVAX/USDT [T] | Cripto tendencia | SELL | -1.00 | 5.75 | -19.52% | 36 | ↑ | bajista | — |
 
 ## 7. Dólar CCL implícito
 
 | Vía | CCL |
 |---|---|
-| GGAL | 1,754.66 |
-| YPFD | 1,751.88 |
+| GGAL | 1,755.96 |
+| YPFD | 1,762.21 |
 
 ## 8. Configuración de la estrategia
 
