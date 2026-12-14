@@ -2335,3 +2335,14 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-14T14:21:50+00:00,alert,paper,GOOGL.BA,byma,SELL,,8235.0,,,,score -0.455,
 2026-12-14T14:21:51+00:00,alert,paper,AMZN.BA,byma,BUY,,3092.5,2434.852932613144,4407.794134773712,,score 0.409,
 2026-12-14T14:21:54+00:00,trade,paper,AMZN.BA,byma,sell,168.0,2860.611610915193,,,-46487.50827005005,stop,"{""resumen"":""Venta por stop con resultado -7.7%."",""pro"":[""Se respetó el stop: la pérdida quedó acotada en -7.7%""],""contra"":[""La tendencia sigue alcista: el stop pudo saltar por ruido; un stop más amplio habría evitado la salida""],""ret"":-0.0772,""score"":0.409}"
+2026-12-14T14:31:48+00:00,alert,paper,SPY,us,SELL,,708.239990234375,,,,score -0.53,
+2026-12-14T14:31:49+00:00,alert,paper,NVDA,us,SELL,,128.36790466308594,,,,score -0.404,
+2026-12-14T14:31:53+00:00,alert,paper,GGAL,us,SELL,,28.5,,,,score -0.409,
+2026-12-14T14:31:55+00:00,alert,paper,MSFT,us,SELL,,439.4700012207031,,,,score -0.5,
+2026-12-14T14:31:56+00:00,alert,paper,GOOGL,us,SELL,,270.9649963378906,,,,score -0.636,
+2026-12-14T14:31:56+00:00,alert,paper,META,us,BUY,,683.7872924804688,634.0790901610753,783.2036971192556,,score 0.5,
+2026-12-14T14:31:56+00:00,alert,paper,TSLA,us,SELL,,360.8699951171875,,,,score -0.5,
+2026-12-14T14:32:03+00:00,alert,paper,BA,us,SELL,,152.17999267578125,,,,score -0.636,
+2026-12-14T14:32:10+00:00,alert,paper,TRAN.BA,byma,BUY,,2900.0,2541.9156708151677,3616.168658369664,,score 0.5,
+2026-12-14T14:32:14+00:00,trade,paper,PFE,us,sell,11.959467145809054,27.615603120906673,,,-18.7352941413331,stop,"{""resumen"":""Venta por stop con resultado -4.2%."",""pro"":[""Se respetó el stop: la pérdida quedó acotada en -4.2%""],""contra"":[],""ret"":-0.0421,""score"":-0.136}"
+2026-12-14T14:32:20+00:00,trade,paper,META,us,buy,0.47692379209869445,684.129186126709,634.0790901610753,783.2036971192556,,score 0.5,"{""resumen"":""Compra con score +0.50: 3 argumentos a favor y 1 en contra. Riesgo definido con stop en 634.08 y objetivo en 783.20."",""pro"":[""Tendencia alcista (precio y EMA rápida sobre EMA lenta) (+0.36 al score)"",""Histograma MACD positivo (+0.14 al score)"",""La temporalidad mayor también es alcista""],""contra"":[""El objetivo (783.20) está por encima de la resistencia de 50 velas (771.27)""],""score"":0.5,""rsi"":61.4,""comp"":{""trend"":0.364,""rsi"":0.0,""macd"":0.136,""patterns"":0.0}}"
