@@ -2349,3 +2349,7 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-14T14:40:53+00:00,alert,paper,BTC/USDT [T],crypto_t,SELL,,47585.7734375,37825.21637540393,475857.734375,,score -1.0,
 2026-12-14T14:42:29+00:00,alert,paper,MIRG.BA,byma,SELL,,1700.0,,,,score -0.409,
 2026-12-14T14:42:33+00:00,alert,paper,NVDA.BA,byma,SELL,,9365.0,,,,score -0.5,
+2026-12-14T14:50:43+00:00,alert,paper,BTC/USDT [T],crypto_t,SELL,,47625.6,37878.843525173936,476256.0,,score -1.0,
+2026-12-14T14:51:46+00:00,alert,paper,JPM,us,SELL,,302.9849853515625,,,,score -0.452,
+2026-12-14T14:52:00+00:00,alert,paper,BMA,us,SELL,,55.470001220703125,,,,score -0.409,
+2026-12-14T14:52:03+00:00,alert,paper,SUPV,us,SELL,,5.079999923706055,,,,score -0.409,
