@@ -2360,3 +2360,4 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-14T15:22:05+00:00,alert,paper,TEO,us,SELL,,10.770000457763672,,,,score -0.409,
 2026-12-14T15:32:13+00:00,alert,paper,BBAR,us,SELL,,9.029899597167969,,,,score -0.409,
 2026-12-14T15:42:00+00:00,alert,paper,BBAR.BA,byma,SELL,,5300.0,,,,score -0.409,
+2026-12-14T15:51:52+00:00,alert,paper,NFLX,us,SELL,,59.130001068115234,,,,score -0.409,
