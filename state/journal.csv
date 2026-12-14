@@ -2330,3 +2330,8 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-14T00:01:14+00:00,alert,paper,DOGE/USDT [T],crypto_t,SELL,,0.04793,0.037804743440748995,0.4793,,score -1.0,
 2026-12-14T00:01:22+00:00,alert,paper,LINK/USDT [T],crypto_t,SELL,,7.214,5.700382265847441,72.14,,score -1.0,
 2026-12-14T00:01:29+00:00,alert,paper,AVAX/USDT [T],crypto_t,SELL,,5.749,4.587040714248825,57.489999999999995,,score -1.0,
+2026-12-14T14:21:40+00:00,alert,paper,TXAR.BA,byma,BUY,,721.0,551.7308840122444,1059.5382319755113,,score 0.573,
+2026-12-14T14:21:44+00:00,alert,paper,LOMA.BA,byma,BUY,,3290.0,2972.0222366634302,3925.9555266731395,,score 0.5,
+2026-12-14T14:21:50+00:00,alert,paper,GOOGL.BA,byma,SELL,,8235.0,,,,score -0.455,
+2026-12-14T14:21:51+00:00,alert,paper,AMZN.BA,byma,BUY,,3092.5,2434.852932613144,4407.794134773712,,score 0.409,
+2026-12-14T14:21:54+00:00,trade,paper,AMZN.BA,byma,sell,168.0,2860.611610915193,,,-46487.50827005005,stop,"{""resumen"":""Venta por stop con resultado -7.7%."",""pro"":[""Se respetó el stop: la pérdida quedó acotada en -7.7%""],""contra"":[""La tendencia sigue alcista: el stop pudo saltar por ruido; un stop más amplio habría evitado la salida""],""ret"":-0.0772,""score"":0.409}"
