@@ -2377,3 +2377,9 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-15T00:01:35+00:00,alert,paper,LINK/USDT [T],crypto_t,SELL,,6.89199,5.363437341376043,68.9199,,score -1.0,
 2026-12-15T00:01:42+00:00,alert,paper,AVAX/USDT [T],crypto_t,SELL,,5.547,4.3970675216248845,55.47,,score -1.0,
 2026-12-15T14:01:53+00:00,trade,paper,TRAN.BA,byma,buy,162.0,2896.4474999999998,2525.1299565294535,3634.740086941093,,score 0.5,"{""resumen"":""Compra con score +0.50: 2 argumentos a favor y 3 en contra. Riesgo definido con stop en 2,525.13 y objetivo en 3,634.74."",""pro"":[""Tendencia alcista (precio y EMA rápida sobre EMA lenta) (+0.36 al score)"",""Histograma MACD positivo (+0.14 al score)""],""contra"":[""Volatilidad alta (ATR 6.4% del precio): el stop puede saltar por ruido"",""RSI 68: poco margen antes de sobrecompra"",""El objetivo (3,634.74) está por encima de la resistencia de 50 velas (3,190.00)""],""score"":0.5,""rsi"":67.8,""comp"":{""trend"":0.364,""rsi"":0.0,""macd"":0.136,""patterns"":0.0}}"
+2026-12-15T14:21:46+00:00,alert,paper,TXAR.BA,byma,BUY,,710.0,644.5766371950432,840.8467256099135,,score 0.56,
+2026-12-15T14:21:48+00:00,alert,paper,TGSU2.BA,byma,SELL,,7670.0,,,,score -0.36,
+2026-12-15T14:21:50+00:00,alert,paper,LOMA.BA,byma,BUY,,3340.0,3020.4492197588997,3979.101560482201,,score 0.5,
+2026-12-15T14:21:56+00:00,alert,paper,TRAN.BA,byma,BUY,,2952.5,2596.1921024916355,3665.115795016729,,score 0.5,
+2026-12-15T14:21:59+00:00,alert,paper,GOOGL.BA,byma,SELL,,8175.0,,,,score -0.636,
+2026-12-15T14:22:00+00:00,alert,paper,NVDA.BA,byma,SELL,,9135.0,,,,score -0.5,
