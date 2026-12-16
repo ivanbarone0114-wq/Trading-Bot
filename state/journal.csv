@@ -2431,3 +2431,5 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-16T15:31:34+00:00,alert,paper,GGAL.BA,byma,SELL,,5255.0,,,,score -0.409,
 2026-12-16T15:31:48+00:00,alert,paper,YPF,us,SELL,,34.11000061035156,,,,score -0.409,
 2026-12-16T15:41:52+00:00,alert,paper,TGSU2.BA,byma,SELL,,7710.0,,,,score -0.36,
+2026-12-16T16:22:03+00:00,alert,paper,EDN.BA,byma,SELL,,1246.0,,,,score -0.409,
+2026-12-16T16:22:09+00:00,alert,paper,KO.BA,byma,BUY,,32540.0,30934.283254185237,35751.43349162953,,score 0.409,
