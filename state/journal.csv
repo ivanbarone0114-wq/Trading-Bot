@@ -2410,3 +2410,6 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-16T00:01:28+00:00,alert,paper,DOGE/USDT [T],crypto_t,SELL,,0.04404,0.0342600712167915,0.4404,,score -1.0,
 2026-12-16T00:01:35+00:00,alert,paper,LINK/USDT [T],crypto_t,SELL,,6.9274,5.414545120697941,69.274,,score -1.0,
 2026-12-16T00:01:42+00:00,alert,paper,AVAX/USDT [T],crypto_t,SELL,,5.494,4.384243226744713,54.94,,score -1.0,
+2026-12-16T04:01:07+00:00,alert,paper,XRP/USDT [F],crypto_f,BUY,,0.74515,0.7139022345433144,0.76108,,score 1.0,
+2026-12-16T04:01:14+00:00,alert,paper,ADA/USDT [F],crypto_f,BUY,,0.121908,0.11600464355063758,0.123344,,score 1.0,
+2026-12-16T04:01:35+00:00,trade,paper,XRP/USDT [F],crypto_f,buy,620.4153819086235,0.745522575,0.7139022345433144,0.76108,,score 1.0,"{""resumen"":""Fibonacci 4 h: compra en el rebote del retroceso. Stop 0.7139 (debajo del mínimo del impulso), objetivo 0.7611 (máximo del impulso), cierre forzado a las 60 velas de 4 h."",""pro"":[""Impulso alcista de 0.7168 a 0.7611; retroceso actual 36%"",""La vela tocó la zona 50%-78,6%"",""Vela alcista (cierre sobre apertura)"",""Cerró sobre el 61,8%""],""contra"":[""Variante elegida entre 144: el resultado en datos reales puede ser casualidad""],""score"":1.0,""rsi"":38.1}"
