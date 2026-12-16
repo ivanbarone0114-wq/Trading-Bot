@@ -2435,3 +2435,4 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-16T16:22:09+00:00,alert,paper,KO.BA,byma,BUY,,32540.0,30934.283254185237,35751.43349162953,,score 0.409,
 2026-12-16T16:32:27+00:00,trade,paper,SPY.BA,byma,sell,1.0,20122.84794949558,,,-1033.8018382013906,stop,"{""resumen"":""Venta por stop con resultado -3.7%."",""pro"":[""Se respetó el stop: la pérdida quedó acotada en -3.7%""],""contra"":[],""ret"":-0.0372,""score"":-0.068}"
 2026-12-16T16:42:05+00:00,alert,paper,CRES.BA,byma,SELL,,1445.0,,,,score -0.409,
+2026-12-16T18:01:43+00:00,alert,paper,YPFD.BA,byma,SELL,,5960.0,,,,score -0.409,
