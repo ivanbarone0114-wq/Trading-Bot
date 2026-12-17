@@ -2464,3 +2464,6 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-17T14:32:09+00:00,alert,paper,UNH,us,SELL,,339.3699951171875,,,,score -0.636,
 2026-12-17T14:32:15+00:00,alert,paper,BA,us,SELL,,151.08970642089844,,,,score -0.5,
 2026-12-17T14:41:45+00:00,alert,paper,XOM,us,SELL,,149.26499938964844,,,,score -0.421,
+2026-12-17T14:52:07+00:00,alert,paper,DIS,us,BUY,,125.70999908447266,120.25867481289538,136.6126476276272,,score 0.409,
+2026-12-17T14:52:11+00:00,alert,paper,TGS,us,SELL,,21.799999237060547,,,,score -0.409,
+2026-12-17T14:52:25+00:00,trade,paper,DIS,us,buy,2.0880517048521496,125.77285408401488,120.25867481289538,136.6126476276272,,score 0.409,"{""resumen"":""Compra con score +0.41: 3 argumentos a favor y 2 en contra. Riesgo definido con stop en 120.26 y objetivo en 136.61."",""pro"":[""Tendencia alcista (precio y EMA rápida sobre EMA lenta) (+0.36 al score)"",""Velas: martillo,doji (+0.18 al score)"",""La temporalidad mayor también es alcista""],""contra"":[""Histograma MACD negativo (-0.14 al score)"",""El objetivo (136.61) está por encima de la resistencia de 50 velas (133.35)""],""score"":0.409,""rsi"":52.1,""comp"":{""trend"":0.364,""rsi"":0.0,""macd"":-0.136,""patterns"":0.182}}"
