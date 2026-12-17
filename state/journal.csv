@@ -2449,3 +2449,8 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-17T00:01:35+00:00,alert,paper,LINK/USDT [T],crypto_t,SELL,,6.9627,5.482192256679523,69.627,,score -1.0,
 2026-12-17T00:01:42+00:00,alert,paper,AVAX/USDT [T],crypto_t,SELL,,5.678,4.599076339927618,56.78,,score -1.0,
 2026-12-17T10:31:37+00:00,trade,paper,XRP/USDT [F],crypto_f,sell,620.4153819086235,0.76069946,,,8.481489584374629,objetivo,"{""resumen"":""Venta por objetivo con resultado +2.1% (Cripto Fibonacci)."",""pro"":[""Se alcanzó el objetivo: +2.1%""],""contra"":[],""ret"":0.0209,""score"":0.0}"
+2026-12-17T14:21:35+00:00,alert,paper,TXAR.BA,byma,SELL,,683.0,,,,score -0.56,
+2026-12-17T14:21:40+00:00,alert,paper,LOMA.BA,byma,BUY,,3252.5,2938.827570681325,3879.8448586373497,,score 0.5,
+2026-12-17T14:21:45+00:00,alert,paper,TRAN.BA,byma,BUY,,2800.0,2449.4990942037934,3501.001811592413,,score 0.5,
+2026-12-17T14:21:47+00:00,alert,paper,GOOGL.BA,byma,SELL,,8180.0,,,,score -0.5,
+2026-12-17T14:21:50+00:00,alert,paper,MELI.BA,byma,SELL,,20730.0,,,,score -0.636,
