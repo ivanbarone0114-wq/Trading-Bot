@@ -2473,3 +2473,4 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-17T15:11:33+00:00,alert,paper,ALUA.BA,byma,BUY,,948.0,867.6042210148443,1108.7915579703115,,score 0.44,
 2026-12-17T16:11:43+00:00,alert,paper,CEPU.BA,byma,BUY,,2020.0,1811.98974007145,2436.0205198571,,score 0.48,
 2026-12-17T16:42:07+00:00,alert,paper,QQQ.BA,byma,BUY,,57700.0,54214.520003381454,64670.95999323709,,score 0.455,
+2026-12-17T18:21:55+00:00,alert,paper,PFE,us,SELL,,25.885099411010742,,,,score -0.5,
