@@ -2511,3 +2511,6 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-18T15:11:57+00:00,alert,paper,AMZN,us,BUY,,262.889892578125,246.5664526734307,295.5367723875136,,score 0.636,
 2026-12-18T15:31:57+00:00,alert,paper,EDN.BA,byma,SELL,,1220.0,,,,score -0.409,
 2026-12-18T15:32:03+00:00,alert,paper,KO.BA,byma,BUY,,32640.0,31141.732572668465,35636.53485466307,,score 0.409,
+2026-12-18T16:00:59+00:00,alert,paper,BTC/USDT [F],crypto_f,BUY,,45382.3,42300.832972297285,46495.5,,score 1.0,
+2026-12-18T16:01:13+00:00,alert,paper,SOL/USDT [F],crypto_f,BUY,,56.28,52.73188527482962,58.62,,score 1.0,
+2026-12-18T16:01:20+00:00,alert,paper,XRP/USDT [F],crypto_f,BUY,,0.76582,0.7129572784784554,0.7919,,score 1.0,
