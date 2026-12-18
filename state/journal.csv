@@ -2501,3 +2501,7 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-18T14:52:04+00:00,alert,paper,BMA,us,SELL,,58.255001068115234,,,,score -0.409,
 2026-12-18T14:52:06+00:00,alert,paper,SUPV,us,SELL,,5.389999866485596,,,,score -0.409,
 2026-12-18T14:52:08+00:00,alert,paper,SUPV.BA,byma,SELL,,1940.0,,,,score -0.409,
+2026-12-18T14:57:38+00:00,alert,paper,GGAL,us,SELL,,30.779499053955078,,,,score -0.36,
+2026-12-18T14:57:49+00:00,alert,paper,COST,us,BUY,,1027.3399658203125,990.8141818074715,1100.3915338459944,,score 0.409,
+2026-12-18T14:57:50+00:00,alert,paper,CAT,us,SELL,,569.2100219726562,,,,score -0.409,
+2026-12-18T14:57:55+00:00,alert,paper,BBAR,us,SELL,,9.5,,,,score -0.409,
