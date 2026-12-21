@@ -2566,3 +2566,5 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-21T15:12:12+00:00,alert,paper,LOMA.BA,byma,BUY,,3447.5,3129.5284374023377,4083.4431251953242,,score 0.5,
 2026-12-21T15:21:45+00:00,alert,paper,TXAR.BA,byma,SELL,,688.5,,,,score -0.4,
 2026-12-21T15:22:12+00:00,alert,paper,BBAR.BA,byma,SELL,,5800.0,,,,score -0.409,
+2026-12-21T15:31:53+00:00,alert,paper,PFE,us,SELL,,25.895000457763672,,,,score -0.5,
+2026-12-21T15:32:00+00:00,alert,paper,CRES.BA,byma,SELL,,1506.0,,,,score -0.409,
