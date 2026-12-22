@@ -2602,3 +2602,5 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-22T14:42:11+00:00,alert,paper,UNH,us,SELL,,347.79998779296875,,,,score -0.409,
 2026-12-22T15:02:19+00:00,alert,paper,TECO2.BA,byma,BUY,,4100.0,3664.507297154769,4970.985405690462,,score 0.5,
 2026-12-22T15:31:43+00:00,alert,paper,TXAR.BA,byma,BUY,,705.0,643.0465423044433,828.9069153911134,,score 0.455,
+2026-12-22T15:52:11+00:00,alert,paper,SUPV,us,SELL,,5.695000171661377,,,,score -0.409,
+2026-12-22T15:52:11+00:00,alert,paper,BBAR,us,SELL,,10.219799995422363,,,,score -0.409,
