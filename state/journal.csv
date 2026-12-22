@@ -2607,3 +2607,4 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-22T16:01:41+00:00,alert,paper,DOGE/USDT [F],crypto_f,BUY,,0.04773,0.04518727800334168,0.05103,,score 1.0,
 2026-12-22T16:02:17+00:00,alert,paper,CRES.BA,byma,SELL,,1495.0,,,,score -0.409,
 2026-12-22T16:42:06+00:00,alert,paper,BBAR.BA,byma,SELL,,5975.0,,,,score -0.409,
+2026-12-22T17:01:59+00:00,alert,paper,NFLX,us,SELL,,63.064998626708984,,,,score -0.409,
