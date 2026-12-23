@@ -2650,3 +2650,4 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-23T14:51:48+00:00,alert,paper,ALUA.BA,byma,BUY,,912.0,832.4224880066147,1071.1550239867706,,score 0.5,
 2026-12-23T15:01:59+00:00,alert,paper,YPF,us,SELL,,37.880001068115234,,,,score -0.409,
 2026-12-23T15:02:16+00:00,alert,paper,SUPV,us,SELL,,5.775000095367432,,,,score -0.409,
+2026-12-23T16:01:49+00:00,alert,paper,YPFD.BA,byma,SELL,,6605.0,,,,score -0.36,
