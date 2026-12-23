@@ -2647,3 +2647,4 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-23T14:32:13+00:00,alert,paper,PFE,us,SELL,,26.3799991607666,,,,score -0.5,
 2026-12-23T14:32:15+00:00,alert,paper,PEP,us,BUY,,139.92999267578125,133.75306909264353,152.28383984205672,,score 0.636,
 2026-12-23T14:32:19+00:00,alert,paper,GLOB,us,SELL,,40.16999816894531,,,,score -0.5,
+2026-12-23T14:51:48+00:00,alert,paper,ALUA.BA,byma,BUY,,912.0,832.4224880066147,1071.1550239867706,,score 0.5,
