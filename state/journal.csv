@@ -2631,3 +2631,4 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-23T03:01:12+00:00,alert,paper,ETH/USDT [T],crypto_t,SELL,,1546.4,1232.2415966936962,15464.0,,score -0.748,
 2026-12-23T03:03:00+00:00,alert,paper,AVAX/USDT [T],crypto_t,SELL,,5.821,4.807568612350108,58.209999999999994,,score -1.0,
 2026-12-23T10:01:16+00:00,alert,paper,SOL/USDT [T],crypto_t,SELL,,60.40728759765625,49.00982300107654,604.0728759765625,,score -1.0,
+2026-12-23T10:11:03+00:00,alert,paper,SOL/USDT [T],crypto_t,SELL,,60.41,48.44072678928867,604.0999999999999,,score -1.0,
