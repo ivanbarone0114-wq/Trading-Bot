@@ -2675,3 +2675,4 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-24T00:01:37+00:00,alert,paper,LINK/USDT [T],crypto_t,SELL,,7.70882,6.316765050616087,77.0882,,score -0.896,
 2026-12-24T00:01:44+00:00,alert,paper,AVAX/USDT [T],crypto_t,SELL,,5.831,4.832318149024846,58.31,,score -0.96,
 2026-12-24T00:01:47+00:00,alert,paper,AVAX/USDT [F],crypto_f,BUY,,5.831,5.52575614694285,5.994,,score 1.0,
+2026-12-24T10:31:48+00:00,trade,paper,ETH/USDT [F],crypto_f,sell,0.18691903856905603,1584.2075,,,12.211421722442537,objetivo,"{""resumen"":""Venta por objetivo con resultado +4.6% (Cripto Fibonacci)."",""pro"":[""Se alcanzó el objetivo: +4.6%""],""contra"":[],""ret"":0.0457,""score"":0.0}"
