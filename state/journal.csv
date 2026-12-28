@@ -2772,3 +2772,4 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-28T14:42:41+00:00,alert,paper,YPF,us,SELL,,37.560001373291016,,,,score -0.409,
 2026-12-28T14:42:54+00:00,alert,paper,GLOB,us,SELL,,40.630001068115234,,,,score -0.5,
 2026-12-28T15:02:52+00:00,alert,paper,CAT,us,SELL,,583.1099853515625,,,,score -0.409,
+2026-12-28T15:33:02+00:00,alert,paper,AMZN.BA,byma,BUY,,3332.5,3145.2838873133364,3706.9322253733276,,score 0.5,
