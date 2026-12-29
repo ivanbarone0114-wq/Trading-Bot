@@ -2810,3 +2810,6 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2026-12-29T14:52:37+00:00,alert,paper,TXAR.BA,byma,SELL,,689.0,,,,score -0.6,
 2026-12-29T14:52:43+00:00,alert,paper,NVDA,us,SELL,,141.5399932861328,,,,score -0.366,
 2026-12-29T14:53:00+00:00,alert,paper,CAT,us,SELL,,585.0150146484375,,,,score -0.409,
+2026-12-29T15:23:49+00:00,alert,paper,TGSU2.BA,byma,BUY,,8410.0,7648.36089150812,9933.27821698376,,score 0.5,
+2026-12-29T15:24:31+00:00,alert,paper,JPM,us,SELL,,311.20001220703125,,,,score -0.409,
+2026-12-29T15:25:07+00:00,alert,paper,BA,us,SELL,,161.72999572753906,,,,score -0.409,
