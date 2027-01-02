@@ -2881,3 +2881,11 @@ time,kind,mode,symbol,market,side,qty,price,stop,target,pnl,note,detail
 2027-01-01T00:01:52+00:00,alert,paper,AVAX/USDT [T],crypto_t,SELL,,5.547,4.67787506447032,55.47,,score -1.0,
 2027-01-01T00:01:54+00:00,trade,paper,BTC/USDT [F],crypto_f,buy,0.006482326760614224,49420.698,47545.13332999564,51706.0,,score 1.0,"{""resumen"":""Fibonacci 4 h: compra en el rebote del retroceso. Stop 47,545.1333 (debajo del mínimo del impulso), objetivo 51,706.0000 (máximo del impulso), cierre forzado a las 60 velas de 4 h."",""pro"":[""Impulso alcista de 47,716.2000 a 51,706.0000; retroceso actual 58%"",""La vela tocó la zona 50%-78,6%"",""Vela alcista (cierre sobre apertura)"",""Cerró sobre el 61,8%""],""contra"":[""Variante elegida entre 144: el resultado en datos reales puede ser casualidad""],""score"":1.0,""rsi"":51.3}"
 2027-01-01T21:41:40+00:00,trade,paper,BTC/USDT [F],crypto_f,sell,0.006482326760614224,47521.360763330646,,,-12.9405346984434,stop,"{""resumen"":""Venta por stop con resultado -3.8% (Cripto Fibonacci)."",""pro"":[""Se respetó el stop: la pérdida quedó acotada en -3.8%""],""contra"":[],""ret"":-0.038,""score"":0.0}"
+2027-01-02T00:01:09+00:00,alert,paper,BTC/USDT [T],crypto_t,SELL,,47383.3,39832.4475230225,473833.0,,score -0.999,
+2027-01-02T00:01:16+00:00,alert,paper,ETH/USDT [T],crypto_t,SELL,,1551.28,1281.1869988937422,15512.8,,score -0.528,
+2027-01-02T00:01:23+00:00,alert,paper,SOL/USDT [T],crypto_t,SELL,,58.61,48.87891415440116,586.1,,score -0.966,
+2027-01-02T00:01:31+00:00,alert,paper,XRP/USDT [T],crypto_t,SELL,,0.73066,0.6117772271796551,7.3065999999999995,,score -1.0,
+2027-01-02T00:01:38+00:00,alert,paper,ADA/USDT [T],crypto_t,SELL,,0.122716,0.10125668888099124,1.22716,,score -1.0,
+2027-01-02T00:01:45+00:00,alert,paper,DOGE/USDT [T],crypto_t,SELL,,0.04399,0.03600738373884152,0.4399,,score -1.0,
+2027-01-02T00:01:52+00:00,alert,paper,LINK/USDT [T],crypto_t,SELL,,7.20122,5.919790091605639,72.0122,,score -1.0,
+2027-01-02T00:01:59+00:00,alert,paper,AVAX/USDT [T],crypto_t,SELL,,5.422,4.544439714883785,54.22,,score -1.0,
